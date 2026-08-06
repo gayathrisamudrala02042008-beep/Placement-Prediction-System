@@ -1,0 +1,78 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="table-card" style="max-width:700px;margin:auto;padding:30px;text-align:center;">
+
+    <h2 class="page-title">Upload Dataset</h2>
+
+    <p class="subtitle">
+        Select a CSV file to upload into the system.
+    </p>
+
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+
+        <div style="
+            border:2px dashed #4CAF50;
+            border-radius:12px;
+            padding:40px;
+            background:#f8fdf8;
+            margin:25px 0;
+        ">
+
+            <h3>📂 Choose CSV File</h3>
+
+            <br>
+
+            <input
+                type="file"
+                name="dataset"
+                accept=".csv"
+                required
+                style="
+                    padding:10px;
+                    border:1px solid #ccc;
+                    border-radius:8px;
+                    background:white;
+                "
+            >
+
+            <br><br>
+
+            <button
+                type="submit"
+                style="
+                    background:#28a745;
+                    color:white;
+                    border:none;
+                    padding:12px 30px;
+                    border-radius:8px;
+                    font-size:16px;
+                    cursor:pointer;
+                "
+            >
+                Upload Dataset
+            </button>
+
+        </div>
+
+    </form>
+
+    {% if message %}
+
+        <div style="
+            background:#d4edda;
+            color:#155724;
+            padding:15px;
+            border-radius:8px;
+            margin-top:20px;
+            font-weight:bold;
+        ">
+            {{ message }}
+        </div>
+
+    {% endif %}
+
+</div>
+
+{% endblock %}

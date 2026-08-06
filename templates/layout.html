@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Placement Prediction System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+
+        <i class="fa-solid fa-graduation-cap"></i>
+
+        <h2>Placement AI</h2>
+
+        <p>KL University</p>
+
+    </div>
+
+    <ul>
+
+
+
+<li><a href="/"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+
+<li><a href="/prediction"><i class="fa-solid fa-user-graduate"></i> Prediction</a></li>
+
+<li><a href="/students"><i class="fa-solid fa-users"></i> Students</a></li>
+
+<li><a href="/analytics"><i class="fa-solid fa-chart-column"></i> Analytics</a></li>
+
+<li><a href="/upload"><i class="fa-solid fa-upload"></i> Upload Dataset</a></li>
+
+<li><a href="/eda"><i class="fa-solid fa-chart-pie"></i> EDA</a></li>
+
+<li><a href="/performance"><i class="fa-solid fa-brain"></i> Model Performance</a></li>
+
+<li><a href="/missing"><i class="fa-solid fa-circle-exclamation"></i> Missing Values</a></li>
+
+<li><a href="/about"><i class="fa-solid fa-circle-info"></i> About</a></li>
+
+
+
+    </ul>
+
+</div>
+
+<div class="main">
+
+    <div class="topbar">
+
+        <h1>Student Placement Prediction System</h1>
+
+    </div>
+
+    <div class="content">
+
+        {% block content %}
+
+        {% endblock %}
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

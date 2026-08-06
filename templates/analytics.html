@@ -1,0 +1,157 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h2 class="page-title">
+    Analytics
+</h2>
+
+<p class="subtitle">
+    Dataset Statistics and Placement Analysis
+</p>
+
+<div class="cards">
+
+    <div class="card blue">
+
+        <div>
+
+            <h3>Total Students</h3>
+
+            <h1>{{ total_students }}</h1>
+
+        </div>
+
+        <i class="fa-solid fa-users"></i>
+
+    </div>
+
+    <div class="card green">
+
+        <div>
+
+            <h3>Placed</h3>
+
+            <h1>{{ placed_students }}</h1>
+
+        </div>
+
+        <i class="fa-solid fa-user-check"></i>
+
+    </div>
+
+    <div class="card red">
+
+        <div>
+
+            <h3>Not Placed</h3>
+
+            <h1>{{ not_placed }}</h1>
+
+        </div>
+
+        <i class="fa-solid fa-user-xmark"></i>
+
+    </div>
+
+    <div class="card purple">
+
+        <div>
+
+            <h3>Placement %</h3>
+
+            <h1>{{ placement_percentage }}%</h1>
+
+        </div>
+
+        <i class="fa-solid fa-chart-pie"></i>
+
+    </div>
+
+</div>
+
+<br><br>
+
+<div class="table-card">
+
+    <h3>Gender Distribution</h3>
+
+    <br>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Gender</th>
+
+                <th>Students</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+        {% for g, count in gender.items() %}
+
+            <tr>
+
+                <td>{{ g }}</td>
+
+                <td>{{ count }}</td>
+
+            </tr>
+
+        {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<br>
+
+<div class="table-card">
+
+    <h3>Stream Distribution</h3>
+
+    <br>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Stream</th>
+
+                <th>Students</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+        {% for s, count in stream.items() %}
+
+            <tr>
+
+                <td>{{ s }}</td>
+
+                <td>{{ count }}</td>
+
+            </tr>
+
+        {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</div>
+
+{% endblock %}

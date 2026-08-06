@@ -1,0 +1,66 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h2 class="page-title">
+    Model Performance
+</h2>
+
+<p class="subtitle">
+    Accuracy comparison of all Machine Learning models
+</p>
+
+<div class="table-card">
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Model</th>
+                <th>Accuracy (%)</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+        {% for model, accuracy in accuracy_dict.items() %}
+
+            <tr>
+
+                <td>{{ model }}</td>
+
+                <td>{{ "%.2f"|format(accuracy*100) }}</td>
+
+            </tr>
+
+        {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<br>
+
+<div class="info-box">
+
+    <h3>Best Performing Model</h3>
+
+    <br>
+
+    <h2 style="color:green;">
+        {{ best_model }}
+    </h2>
+
+    <br>
+
+    <h3>
+        Accuracy : {{ best_accuracy }} %
+    </h3>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,160 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h2 class="page-title">
+    Placement Prediction
+</h2>
+
+<p class="subtitle">
+    Enter Student Details
+</p>
+
+<form action="/predict" method="POST">
+
+<div class="prediction-container">
+
+    <h3 class="section-title">Basic Information</h3>
+
+    <div class="cards">
+
+        <div class="input-group">
+            <label>Gender</label>
+            <select name="Gender">
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>City</label>
+            <input type="text" name="City" required>
+        </div>
+
+        <div class="input-group">
+            <label>College Tier</label>
+           <select name="CollegeTier">
+    <option value="Tier1">Tier 1</option>
+    <option value="Tier2">Tier 2</option>
+    <option value="Tier3">Tier 3</option>
+</select>
+        </div>
+
+        <div class="input-group">
+            <label>Stream</label>
+            <input type="text" name="Stream" required>
+        </div>
+
+        <div class="input-group">
+            <label>Specialisation</label>
+            <input type="text" name="Specialisation" required>
+        </div>
+
+        <div class="input-group">
+            <label>Hostel</label>
+            <select name="Hostel">
+                <option>Yes</option>
+                <option>No</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>History Of Backlogs</label>
+            <select name="HistoryOfBacklogs">
+                <option>Yes</option>
+                <option>No</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Extra Curricular</label>
+            <select name="ExtraCurricular">
+                <option>Yes</option>
+                <option>No</option>
+            </select>
+        </div>
+
+    </div>
+
+    <h3 class="section-title">Academic Details</h3>
+
+    <div class="cards">
+
+        <div class="input-group"><label>SGPA Sem 1</label><input type="number" step="0.01" name="SGPA_Sem1" required></div>
+        <div class="input-group"><label>SGPA Sem 2</label><input type="number" step="0.01" name="SGPA_Sem2" required></div>
+        <div class="input-group"><label>SGPA Sem 3</label><input type="number" step="0.01" name="SGPA_Sem3" required></div>
+        <div class="input-group"><label>SGPA Sem 4</label><input type="number" step="0.01" name="SGPA_Sem4" required></div>
+
+        <div class="input-group"><label>SGPA Sem 5</label><input type="number" step="0.01" name="SGPA_Sem5" required></div>
+        <div class="input-group"><label>SGPA Sem 6</label><input type="number" step="0.01" name="SGPA_Sem6" required></div>
+        <div class="input-group"><label>SGPA Sem 7</label><input type="number" step="0.01" name="SGPA_Sem7" required></div>
+        <div class="input-group"><label>SGPA Sem 8</label><input type="number" step="0.01" name="SGPA_Sem8" required></div>
+
+        <div class="input-group"><label>CGPA</label><input type="number" step="0.01" name="CGPA" required></div>
+
+        <div class="input-group">
+            <label>CGPA Tier</label>
+            <select name="CGPA_Tier">
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Average</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Attendance (%)</label>
+            <input type="number" step="0.01" name="AttendancePercent" required>
+        </div>
+
+    </div>
+
+    <h3 class="section-title">Skills & Activities</h3>
+
+    <div class="cards">
+
+        <div class="input-group"><label>Internships</label><input type="number" name="Internships" required></div>
+        <div class="input-group"><label>Projects</label><input type="number" name="Projects" required></div>
+        <div class="input-group"><label>Workshops</label><input type="number" name="Workshops" required></div>
+        <div class="input-group"><label>Certifications</label><input type="number" name="Certifications" required></div>
+
+        <div class="input-group"><label>Publications</label><input type="number" name="Publications" required></div>
+        <div class="input-group"><label>Aptitude Score</label><input type="number" step="0.01" name="AptitudeTestScore" required></div>
+        <div class="input-group"><label>Soft Skills</label><input type="number" step="0.01" name="SoftSkillsRating" required></div>
+        <div class="input-group"><label>Coding Score</label><input type="number" step="0.01" name="CodingTestScore" required></div>
+
+        <div class="input-group"><label>Mock Interview</label><input type="number" step="0.01" name="MockInterviewScore" required></div>
+
+    </div>
+
+    <br>
+
+    <center>
+
+        <button class="predict-btn" type="submit">
+            Predict Placement
+        </button>
+
+    </center>
+
+</div>
+
+</form>
+
+{% if prediction %}
+
+<div class="prediction-result">
+
+    <div class="result-box">
+
+        Prediction Result :
+        <br><br>
+
+        {{ prediction }}
+
+    </div>
+
+</div>
+
+{% endif %}
+
+{% endblock %}

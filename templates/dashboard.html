@@ -1,0 +1,121 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h2 class="page-title">
+    Dashboard
+</h2>
+
+<p class="subtitle">
+    Student Placement Prediction System Overview
+</p>
+
+<div class="cards">
+
+    <div class="card blue">
+        <div>
+            <h3>Total Students</h3>
+            <h1>{{ total_students }}</h1>
+        </div>
+        <i class="fa-solid fa-users"></i>
+    </div>
+
+    <div class="card green">
+        <div>
+            <h3>Placed Students</h3>
+            <h1>{{ placed_students }}</h1>
+        </div>
+        <i class="fa-solid fa-user-check"></i>
+    </div>
+
+    <div class="card red">
+        <div>
+            <h3>Not Placed</h3>
+            <h1>{{ not_placed }}</h1>
+        </div>
+        <i class="fa-solid fa-user-xmark"></i>
+    </div>
+
+    <div class="card purple">
+        <div>
+            <h3>Best Accuracy</h3>
+            <h1>{{ accuracy }}%</h1>
+        </div>
+        <i class="fa-solid fa-chart-line"></i>
+    </div>
+
+</div>
+
+<div class="chart-row">
+
+    <div class="chart-card">
+
+        <h3>Project Features</h3>
+
+        <ul>
+
+            <li>✔ Student Placement Prediction</li>
+
+            <li>✔ Machine Learning Models</li>
+
+            <li>✔ Exploratory Data Analysis</li>
+
+            <li>✔ Data Preprocessing</li>
+
+            <li>✔ Missing Value Analysis</li>
+
+            <li>✔ Model Performance Comparison</li>
+
+        </ul>
+
+    </div>
+
+    <div class="chart-card">
+
+        <h3>Modules</h3>
+
+        <ul>
+
+            <li>Dashboard</li>
+
+            <li>Prediction</li>
+
+            <li>Students</li>
+
+            <li>Analytics</li>
+
+            <li>Upload Dataset</li>
+
+            <li>EDA</li>
+
+            <li>Missing Values</li>
+
+            <li>Performance</li>
+
+            <li>About</li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+<div class="info-box">
+
+    <h2>Project Summary</h2>
+
+    <br>
+
+    <p>
+
+        This Student Placement Prediction System predicts whether a student
+        will be placed based on academic performance, skills,
+        internships, attendance, certifications and other attributes.
+        Multiple Machine Learning algorithms are trained and compared,
+        and the best performing model is used for prediction.
+
+    </p>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,58 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h2 class="page-title">
+    Missing Values
+</h2>
+
+<p class="subtitle">
+    Missing values in the dataset
+</p>
+
+<div class="table-card">
+
+<table>
+
+    <thead>
+
+        <tr>
+            <th>Column Name</th>
+            <th>Missing Values</th>
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+    {% for column, value in missing.items() %}
+
+        <tr>
+
+            <td>{{ column }}</td>
+
+            <td>
+
+                {% if value == 0 %}
+
+                    <span class="success">{{ value }}</span>
+
+                {% else %}
+
+                    <span class="danger">{{ value }}</span>
+
+                {% endif %}
+
+            </td>
+
+        </tr>
+
+    {% endfor %}
+
+    </tbody>
+
+</table>
+
+</div>
+
+{% endblock %}

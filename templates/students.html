@@ -1,0 +1,79 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h2 class="page-title">
+    Students
+</h2>
+
+<p class="subtitle">
+    Student Dataset
+</p>
+
+<div class="table-card">
+
+<table>
+
+    <thead>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Gender</th>
+            <th>City</th>
+            <th>Stream</th>
+            <th>CGPA</th>
+            <th>Attendance</th>
+            <th>Placement</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+    {% for student in students %}
+
+        <tr>
+
+            <td>{{ student.StudentID }}</td>
+
+            <td>{{ student.Gender }}</td>
+
+            <td>{{ student.City }}</td>
+
+            <td>{{ student.Stream }}</td>
+
+            <td>{{ student.CGPA }}</td>
+
+            <td>{{ student.AttendancePercent }}</td>
+
+            <td>
+
+                {% if student.PlacementStatus == 1 %}
+
+                    <span class="success">
+                        Placed
+                    </span>
+
+                {% else %}
+
+                    <span class="danger">
+                        Not Placed
+                    </span>
+
+                {% endif %}
+
+            </td>
+
+        </tr>
+
+    {% endfor %}
+
+    </tbody>
+
+</table>
+
+</div>
+
+{% endblock %}

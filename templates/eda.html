@@ -1,0 +1,119 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h2 class="page-title">Exploratory Data Analysis (EDA)</h2>
+
+<p class="subtitle">
+    Automatically Generated Visualizations
+</p>
+
+<div class="info-box">
+    <h3>EDA Steps Performed</h3>
+
+    <ul>
+        <li>✔ Dataset Shape</li>
+        <li>✔ First 5 Records</li>
+        <li>✔ Last 5 Records</li>
+        <li>✔ Column Names</li>
+        <li>✔ Data Types</li>
+        <li>✔ Dataset Information</li>
+        <li>✔ Numerical Summary</li>
+        <li>✔ Categorical Summary</li>
+        <li>✔ Missing Value Analysis</li>
+        <li>✔ Duplicate Record Analysis</li>
+        <li>✔ Unique Value Analysis</li>
+        <li>✔ Placement Status Distribution</li>
+        <li>✔ Gender Distribution</li>
+        <li>✔ Stream Distribution</li>
+        <li>✔ CGPA Distribution</li>
+        <li>✔ Attendance Distribution</li>
+        <li>✔ Aptitude Score Distribution</li>
+        <li>✔ Coding Score Distribution</li>
+        <li>✔ CGPA vs Placement</li>
+        <li>✔ Attendance vs Placement</li>
+        <li>✔ Coding Score vs Placement</li>
+        <li>✔ Placement Percentage</li>
+        <li>✔ Correlation Heatmap</li>
+        <li>✔ Pair Plot</li>
+        <li>✔ Outlier Detection</li>
+    </ul>
+</div>
+
+<br>
+
+<div class="info-box">
+    <h3>EDA Visualizations</h3>
+
+    <h4>Placement Status Distribution</h4>
+    <img src="{{ url_for('static', filename='images/placement_status.png') }}" width="800">
+
+    <h4>Gender Distribution</h4>
+    <img src="{{ url_for('static', filename='images/gender_distribution.png') }}" width="800">
+
+    <h4>Stream Distribution</h4>
+    <img src="{{ url_for('static', filename='images/stream_distribution.png') }}" width="800">
+
+    <h4>CGPA Distribution</h4>
+    <img src="{{ url_for('static', filename='images/cgpa_histogram.png') }}" width="800">
+
+    <h4>Attendance Distribution</h4>
+    <img src="{{ url_for('static', filename='images/attendance_histogram.png') }}" width="800">
+
+    <h4>Aptitude Distribution</h4>
+    <img src="{{ url_for('static', filename='images/aptitude_histogram.png') }}" width="800">
+
+    <h4>Coding Distribution</h4>
+    <img src="{{ url_for('static', filename='images/coding_histogram.png') }}" width="800">
+
+    <h4>CGPA vs Placement</h4>
+    <img src="{{ url_for('static', filename='images/cgpa_vs_placement.png') }}" width="800">
+
+    <h4>Attendance vs Placement</h4>
+    <img src="{{ url_for('static', filename='images/attendance_vs_placement.png') }}" width="800">
+
+    <h4>Coding Score vs Placement</h4>
+    <img src="{{ url_for('static', filename='images/coding_vs_placement.png') }}" width="800">
+
+    <h4>Placement Percentage</h4>
+    <img src="{{ url_for('static', filename='images/placement_pie.png') }}" width="800">
+
+    <h4>Correlation Heatmap</h4>
+    <img src="{{ url_for('static', filename='images/correlation_heatmap.png') }}" width="800">
+
+    <h4>Pair Plot</h4>
+    <img src="{{ url_for('static', filename='images/pairplot.png') }}" width="800">
+
+    <h4>Outlier Detection</h4>
+    <img src="{{ url_for('static', filename='images/outliers.png') }}" width="800">
+
+    <h4>Placement by Gender</h4>
+    <img src="{{ url_for('static', filename='images/gender_placement.png') }}" width="800">
+
+    <h4>Placement by Stream</h4>
+    <img src="{{ url_for('static', filename='images/stream_placement.png') }}" width="800">
+
+    <h4>Confusion Matrix</h4>
+    <img src="{{ url_for('static', filename='images/confusion_matrix.png') }}" width="800">
+
+    <h4>Model Accuracy Comparison</h4>
+    <img src="{{ url_for('static', filename='images/model_accuracy.png') }}" width="800">
+
+</div>
+
+<br>
+
+<div class="info-box">
+
+    <h3>Conclusion</h3>
+
+    <p>
+        Exploratory Data Analysis was successfully completed. All graphs shown above
+        were generated automatically using Matplotlib and Seaborn during model
+        training. These visualizations help understand the dataset before machine
+        learning model development.
+    </p>
+
+</div>
+
+{% endblock %}
